@@ -21,6 +21,18 @@ Workbook sheets included: `Election_Summary`, `Precinct_Turnout`, `Contest_Summa
 | **Precincts Reported** | 13 / 13 |
 | **Status** | Unofficial |
 
+## Key Findings
+
+This is **not** a 4-vote discrepancy — it is a **53-vote structural gap** where an entire statewide contest (**Initiative Measure 442**, Contest 60) is completely absent from Cedar County's largest ballot style and its votes were reassigned to a style with **zero ballots cast**:
+
+1. **Style `1180` (Precinct 6) — Votes Without Ballots:** Style `1180` records **0 ballots cast** (and 0 Senate votes), yet declares **52 blanks cast** and **672 Measure 442 votes** (**564 For + 108 Against**) with zero ballots behind them.
+2. **Style `1142` (Precinct 6) — Missing Statewide Contest:** Style `1142` — the largest single ballot style in Cedar County with **730 ballots cast** and **705 U.S. Senate votes** — records **0 Measure 442 votes** (`0 For`, `0 Against`).
+3. **The Reconciliation (`52 + 1 = 53`-Vote Structural Gap):** Combining the **52 blanks** declared on Style `1180` with the **672 Measure 442 votes** on Style `1180` (displaced from Style `1142`'s 730 ballots and shifted onto a phantom style ID to mask the absence) still leaves a **53-vote structural discrepancy** (`52 + 1 = 53`) that the clerk's reconciliation math could not absorb.
+4. **Countywide Context (Unofficial):** **4,050** ballots cast out of **5,777** registered voters (**70.11%** turnout), **13 / 13** precincts reported, General Election held **November 3, 2026** (unofficial results).
+5. **Unique Structural Outliers:**
+   - **Style `1142`** is the **only** active ballot style in Cedar County missing **Contest 60 (Initiative Measure 442)**.
+   - **Style `1180`** is the **only** ballot style in Cedar County with votes recorded but **zero ballots cast**.
+
 ## Precinct 6 Detail (`Precinct6_Detail`)
 
 Precinct 6 (id=63) – Style Comparison: Senate vs Measure 442
